@@ -15,9 +15,10 @@ terminales, shell y wallpapers.
 | `.config/quickshell/` | Shell de escritorio en QML (barra, paneles, OSD…) |
 | `.config/starship.toml` | Prompt Starship |
 | `.config/tmux/` | Configuración de tmux |
-| `.zshrc`, `.p10k.zsh` | Zsh + Powerlevel10k |
-| `.bashrc`, `.bash_profile` | Bash |
 | `.wall/` | Wallpapers usados por Quickshell |
+
+Las configuraciones de shell (`~/.zshrc`, `~/.p10k.zsh`, `~/.bashrc` y
+`~/.bash_profile`) no se versionan en este repositorio.
 
 ## Instalación
 

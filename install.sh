@@ -31,11 +31,6 @@ link() {
 
 info "Instalando dotfiles desde $DOTFILES"
 
-# Archivos del home
-for file in .zshrc .p10k.zsh .bashrc .bash_profile; do
-    [ -e "$DOTFILES/$file" ] && link "$DOTFILES/$file" "$HOME/$file"
-done
-
 # Entradas de ~/.config
 shopt -s nullglob
 for entry in "$DOTFILES"/.config/*; do
