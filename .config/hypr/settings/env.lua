@@ -1,0 +1,31 @@
+-------------------------------
+---- ENVIRONMENT VARIABLES ----
+-------------------------------
+
+-- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
+
+local home_dir = os.getenv("HOME")
+
+-- Wayland
+hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
+
+-- Applications
+-- local xdg_data_dirs_old = os.getenv("XDG_DATA_DIRS") or ""
+-- hl.env("XDG_DATA_DIRS", home_dir .. "/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:" .. xdg_data_dirs_old)
+--
+-- Themes
+hl.env("QT_QPA_PLATFORM", "wayland;xcb")
+-- hl.env("QT_QPA_PLATFORMTHEME", "kde")
+-- hl.env("XDG_MENU_PREFIX", "plasma-")
+hl.env("XDG_CURRENT_DESKTOP", "Hyprland")
+hl.env("XDG_SESSION_TYPE", "wayland")
+hl.env("XDG_SESSION_DESKTOP", "Hyprland")
+-- hl.env("GTK_THEME", "Adwaita-dark")
+-- hl.env("QT_QPA_PLATFORMTHEME","qt6ct")
+-- Virtual environment
+-- hl.env("ILLOGICAL_IMPULSE_VIRTUAL_ENV", home_dir .. "/.local/state/quickshell/.venv")
+
+hl.env("HYPRCURSOR_THEME", "Breeze-Dark")
+hl.env("QS_ICON_THEME", "WhiteSur-dark")
+hl.env("XCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_SIZE", "24")

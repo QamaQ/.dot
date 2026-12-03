@@ -1,0 +1,17 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores / temporales
+*.swp
+*.swo
+*~
+.idea/
+
+# Logs y caché
+*.log
+.cache/
+
+# Respaldos generados por install.sh
+.dotfiles-backup/

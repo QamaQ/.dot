@@ -1,0 +1,13 @@
+BarWindows 1.0 BarWindows.qml
+WallpaperWindows 1.0 WallpaperWindows.qml
+BannerWindows 1.0 BannerWindows.qml
+ClickCatcherWindows 1.0 ClickCatcherWindows.qml
+NotificationsWindow 1.0 NotificationsWindow.qml
+WallpaperCenterWindow 1.0 WallpaperCenterWindow.qml
+TrayMenuWindows 1.0 TrayMenuWindows.qml
+MediaWindow 1.0 MediaWindow.qml
+CalendarWindow 1.0 CalendarWindow.qml
+SystemMenuWindow 1.0 SystemMenuWindow.qml
+OsdWindow 1.0 OsdWindow.qml
+ControlCenterWindow 1.0 ControlCenterWindow.qml
+LauncherWindow 1.0 LauncherWindow.qml
